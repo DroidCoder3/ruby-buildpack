@@ -23,7 +23,7 @@
     "cutlass",
     "packager"
   ]
-  revision = "43490c748539be3b642596c84997093a29017481"
+  revision = "25679e7c4d2f301925ae21808e846e3041e05ea3"
 
 [[projects]]
   name = "github.com/elazarl/goproxy"
