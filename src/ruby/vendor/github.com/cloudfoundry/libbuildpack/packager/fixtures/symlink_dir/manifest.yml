@@ -16,5 +16,5 @@ include_files:
 - VERSION
 - bin/filename
 - hi.txt
-- random_dir
+- random_dir/file
 - sym_dir
